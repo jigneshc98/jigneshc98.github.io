@@ -39,7 +39,7 @@ a { color: var(--link); }
 <li><strong>Settings:</strong> such as your invoice settings, language, reminder choices, the name and Bluetooth address of your printer, and the time of your last backup.</li>
 <li><strong>Temporary files:</strong> PDFs and reports made for preview or sharing.</li>
 </ul>
-<p>This data is kept in the app's private storage, which other apps cannot normally open. The app does not add its own encryption or a password, so please use a screen lock on your phone. The app turns off Android's automatic backup for its data.</p>
+<p>This data is kept in the app's private storage, which other apps cannot normally open. Inside the app the data has no encryption or password of its own, so please use a screen lock on your phone. The app turns off Android's automatic backup for its data.</p>
 
 <h2>Your customers' details</h2>
 <p>The customer details you enter stay on your phone, and the developer cannot see them. You, the business owner, decide what to record and who to share it with, and you are responsible for it. Please record only what you need, keep it safe, and answer your customers if they ask about their details.</p>
@@ -59,9 +59,18 @@ a { color: var(--link); }
 <li><strong>Sending a WhatsApp reminder:</strong> the customer's phone number and the message are passed to WhatsApp, or to your web browser if WhatsApp does not open.</li>
 <li><strong>Calling a customer:</strong> the number is passed to your phone's dialler.</li>
 <li><strong>Printing:</strong> the bill is sent over Bluetooth to your printer.</li>
-<li><strong>Making a backup:</strong> the backup file is saved where you choose, such as your phone or a cloud drive. It holds all your bills, customers, items, payments, business profile, logo and signature. <strong>It is not encrypted</strong>, so anyone who gets the file can read it. Keep it somewhere safe.</li>
+<li><strong>Making a backup:</strong> the backup file is saved only where you choose, such as your phone or a cloud drive. It holds all your bills, customers, items, stock, payments, khata entries, business profile with bank details, logo and signature. See Backup files below.</li>
 </ul>
 <p>After that, the app or service you chose handles the data under its own privacy policy.</p>
+
+<h2>Backup files</h2>
+<ul>
+<li><strong>When:</strong> the app makes a backup only when you do it yourself.</li>
+<li><strong>Password:</strong> every new backup is encrypted with a password you set. The app does not save the password, and nobody can recover it, so a backup with a forgotten password cannot be opened. Without the password, others can see only that it is a BillBandhu backup, the file's name with its date and time, its size and technical version numbers.</li>
+<li><strong>Older backups without a password:</strong> early versions of the app made backup files that are not encrypted, so anyone who gets such a file can read it. You can still restore them. Then make a new backup and delete the old file.</li>
+<li><strong>Restoring:</strong> this replaces everything now in the app.</li>
+<li><strong>Deleting:</strong> the app does not delete backup files. Delete them yourself where you saved them. Data you delete in the app stays in the backups you made before.</li>
+</ul>
 
 <h2>Google Play</h2>
 <p>If you install the app from Google Play, Google may give the developer crash reports and usage statistics, depending on your phone's settings. These are not linked to your name.</p>
@@ -72,7 +81,6 @@ a { color: var(--link); }
 <li><strong>Deleting a customer</strong> also deletes the khata entries you added for them. Bills already made for that customer are kept, with the customer's details on them, until you delete those bills.</li>
 <li><strong>Business profile:</strong> you can change or clear the details, and remove the logo and signature, in More &gt; Business profile.</li>
 <li><strong>Files made for sharing:</strong> removed the next time the app starts. Preview files are replaced by the next preview, and Android may remove them sooner.</li>
-<li><strong>Restoring a backup</strong> replaces everything now in the app.</li>
 <li><strong>Everything at once:</strong> the app has no button for this. Clear the app's storage in your phone's Settings, or uninstall the app.</li>
 </ul>
 <p>Backup files, and anything you shared or printed, are not removed by the app. Delete those yourself.</p>
