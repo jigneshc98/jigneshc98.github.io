@@ -23,28 +23,18 @@ a { color: var(--link); }
 </head>
 <body>
 <h1>Document Manager Privacy Policy</h1>
-<p class="date">Effective 26 December 2026</p>
+<p class="date">Effective 27 December 2026</p>
 
 <p>Document Manager is an Android app by Jignesh Adalja for keeping documents, personal details and to-dos for you and people you know. This policy explains what the app stores on your phone, what leaves it, and how to delete it.</p>
 
-<p><strong>In short:</strong> your documents and details stay on your phone unless you share, export, copy or back them up. The developer never receives them. The app has no ads and no user accounts. It uses the internet for one thing: a licence check that asks the website sysmarshal.com whether the app may run. <strong>The developer can use this check to lock the app.</strong></p>
-
-<h2>The licence check</h2>
-<ul>
-<li><strong>What the app does:</strong> it opens the page https://sysmarshal.com/dm.html and looks for the word "Yes".</li>
-<li><strong>When:</strong> the first time you open the app, then when you open or return to the app and 48 hours have passed since the last answer, and whenever you tap Check again.</li>
-<li><strong>What the website can see:</strong> your IP address, the time, and the standard technical details Android adds to a web request, which usually include your phone model and Android version. The app does not send your name, phone number, documents, details or any ID made for you or your phone.</li>
-<li><strong>If the page does not say "Yes":</strong> the app locks. The page is the same for everyone, so this locks the app on every phone when that phone next checks.</li>
-<li><strong>If the app cannot reach the page:</strong> it keeps working for up to 9 days after the last answer, with a warning after the first 48 hours. Then it locks until it can connect. A new installation needs the internet once before it opens.</li>
-</ul>
-<p><strong>While the app is locked,</strong> you cannot view, add, change, share or restore anything in it. You can still take your data with you: tap <strong>Save my documents</strong> on the locked page to save everything as ordinary files or as a backup with a password. If App lock is on, the app asks for your fingerprint, face or screen lock first. A backup can only be opened in the app when it is not locked, so choose ordinary files if you want to use your documents without it. Weekly auto-backup also continues if you turned it on. Nothing is deleted, and everything is there again when the app is unlocked.</p>
+<p><strong>In short:</strong> your documents and details stay on your phone unless you share, export, copy or back them up. The developer never receives them. The app has no ads and no user accounts, and it does not use the internet.</p>
 
 <h2>What the app stores on your phone</h2>
 <ul>
 <li><strong>People and their details:</strong> name, photo and the fields you fill in, such as PAN, Aadhaar, date of birth, mobile, email, address, bank account and demat details, and any fields you add.</li>
 <li><strong>Documents:</strong> the photos and PDFs you add, with their title and type.</li>
 <li><strong>To-dos:</strong> title, notes, person, dates, priority and reminder.</li>
-<li><strong>Settings:</strong> such as theme, app lock, the time of your last backup, your backup folder, your password for weekly auto-backup if you use it, and the last licence answer. The auto-backup password is encrypted with a key protected by your phone, and it is not put in backups.</li>
+<li><strong>Settings:</strong> such as theme, app lock, the time of your last backup, your backup folder, and your password for weekly auto-backup if you use it. The auto-backup password is encrypted with a key protected by your phone, and it is not put in backups.</li>
 <li><strong>The last error, if something went wrong:</strong> the error message, app version, phone model and Android version. It stays on your phone unless you share it from Settings &gt; About.</li>
 </ul>
 <p>All of this is kept in the app's private storage, which other apps cannot normally open. The database with details and to-dos is encrypted, with a key protected by your phone. The document and photo files themselves are not encrypted by the app. Please use a screen lock, and consider turning on App lock in Settings. The app turns off Android's automatic backup for its data.</p>
@@ -54,7 +44,6 @@ a { color: var(--link); }
 
 <h2>Permissions and why they are used</h2>
 <ul>
-<li><strong>Internet:</strong> for the licence check only.</li>
 <li><strong>Camera:</strong> to photograph a document when you choose Take photo.</li>
 <li><strong>Fingerprint or face unlock:</strong> for App lock. Android does the check; the app never sees your fingerprint or face.</li>
 <li><strong>Notifications:</strong> for reminders and backup progress. A reminder shows the to-do's title, its notes and the person's name.</li>
@@ -64,19 +53,20 @@ a { color: var(--link); }
 <p>The app does not ask for your contacts or location. When you add a photo or a file, Android gives the app only what you choose.</p>
 
 <h2>What leaves your phone</h2>
-<p>Apart from the licence check, data leaves the app only when you choose one of these:</p>
+<p>Data leaves the app only when you choose one of these:</p>
 <ul>
 <li><strong>Sharing a person or a document:</strong> the text, PDF or image goes to the app you pick, such as WhatsApp or email. Fields marked as masked, such as Aadhaar and account number, are left out of a person's details unless you include them. Document images are shared as they are.</li>
 <li><strong>Copying a value:</strong> it goes to your phone's clipboard, where other apps may be able to read it.</li>
 <li><strong>Saving a copy to Downloads:</strong> the copy is outside the app's private storage.</li>
 <li><strong>Exporting to Excel:</strong> the file holds every person's details as readable text, including Aadhaar and account numbers. It is not encrypted.</li>
-<li><strong>Saving your documents as ordinary files while the app is locked:</strong> the ZIP file is saved where you choose. It holds every document and photo, and Excel sheets with every person's details and your to-dos, including Aadhaar and account numbers. It is not encrypted, so anyone who gets the file can read it. Hidden fields are left out.</li>
+<li><strong>Saving everything as ordinary files (Settings &gt; Backup &amp; Restore):</strong> the ZIP file is saved where you choose. It holds every document and photo, and Excel sheets with every person's details and your to-dos, including Aadhaar and account numbers. It is not encrypted, so anyone who gets the file can read it. Hidden fields are left out.</li>
 <li><strong>Making a backup:</strong> the file is saved where you choose, such as your phone or a cloud drive. It holds everything in the app. It is encrypted only if you set a password. Even then, the backup date, phone model and number of people, documents and to-dos can be read without the password.</li>
 <li><strong>Weekly auto-backup, if you turn it on:</strong> these files are saved to the folder you chose and hold everything in the app. They are encrypted with the password you set. As with other backups, the backup date, phone model and number of people, documents and to-dos can be read without it. If you forget the password, nobody can recover it and the backup cannot be opened.</li>
 <li><strong>Weekly auto-backups made by earlier versions of the app</strong> have <strong>no password</strong>. Anyone who can open the folder can read them. The app does not delete these files, so please delete them yourself once you have a new backup.</li>
 <li><strong>Calling or messaging a number, or sharing an error report:</strong> the number or report is passed to the app you use.</li>
 </ul>
 <p>After that, the app or service you chose handles the data under its own privacy policy.</p>
+<p><strong>Version 1.0 of the app</strong> also opened the page https://sysmarshal.com/dm.html every 48 hours to check whether the app may run. The website could see the phone's IP address, the time and the standard technical details of a web request. Newer versions do not do this, so please update.</p>
 
 <h2>Google Play</h2>
 <p>If you install the app from Google Play, Google may give the developer crash reports and usage statistics, depending on your phone's settings. These are not linked to your name.</p>
