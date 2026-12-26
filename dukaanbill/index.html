@@ -27,7 +27,7 @@ a { color: var(--link); }
 
 <p>DukaanBill is an Android app by Jignesh Adalja for making bills, keeping customer and supplier balances, and tracking stock. This policy explains what the app stores on your phone, what leaves it, and how to delete it.</p>
 
-<p><strong>In short:</strong> your shop details, customers and bills stay on your phone unless you share, download or print them. The developer never receives them. The app has no ads, no user accounts and no permission to use the internet.</p>
+<p><strong>In short:</strong> your shop details, customers and bills stay on your phone unless you share, download, print or back them up. The developer never receives them. The app has no ads, no user accounts and no permission to use the internet.</p>
 
 <h2>What the app stores on your phone</h2>
 <ul>
@@ -40,7 +40,16 @@ a { color: var(--link); }
 <li><strong>Temporary files:</strong> a PDF of each bill you open.</li>
 </ul>
 <p>This data is kept in the app's private storage, which other apps cannot normally open. The app does not add its own encryption or a password, so please use a screen lock on your phone.</p>
-<p><strong>The app makes no backup, and it turns off Android's automatic backup for its data.</strong> If you lose the phone, clear the app's storage or uninstall the app, your bills and accounts are gone.</p>
+<p><strong>The app makes a backup only when you do it yourself, and it turns off Android's automatic backup for its data.</strong> If you lose the phone, clear the app's storage or uninstall the app, everything since your last backup is gone. The app shows the date of your last backup and reminds you when you have none or it is more than 30 days old.</p>
+
+<h2>Backup files</h2>
+<ul>
+<li><strong>What is in the file:</strong> everything in the app: your shop's details and logo, parties, bills, payments, items, stock and settings. That includes your customers' names, mobile numbers and addresses.</li>
+<li><strong>Where it goes:</strong> only to the place you choose, such as a folder on your phone or a cloud drive. The developer does not get it. If you choose a cloud drive, its own privacy policy applies.</li>
+<li><strong>Password:</strong> every backup is encrypted with a password you set. The app does not save the password, and nobody can recover it, so a backup with a forgotten password cannot be opened. Without the password, others can see only that it is a DukaanBill backup, the file's name with its date, its size and technical version numbers.</li>
+<li><strong>Restoring:</strong> this replaces everything in the app with what is in the file.</li>
+<li><strong>Deleting:</strong> the app does not delete backup files. Delete them yourself where you saved them. Data you delete in the app stays in the backups you made before.</li>
+</ul>
 
 <h2>Your customers' details</h2>
 <p>The customer details you enter stay on your phone, and the developer cannot see them. You, the shop owner, decide what to record and who to share it with, and you are responsible for it. Please record only what you need, keep it safe, and answer your customers if they ask about their details.</p>
@@ -58,6 +67,7 @@ a { color: var(--link); }
 <li><strong>Sending a payment reminder:</strong> the customer's mobile number and the message are passed to WhatsApp. If WhatsApp cannot be used, the message goes to the app you pick. The message has the customer's name, the amount due and your UPI ID if you saved one.</li>
 <li><strong>Calling a party:</strong> the number is passed to your phone's dialler.</li>
 <li><strong>Downloading a bill:</strong> the PDF is saved in Downloads/DukaanBill, outside the app's private storage.</li>
+<li><strong>Making a backup:</strong> the encrypted file is saved where you choose. See Backup files above.</li>
 <li><strong>Printing a bill:</strong> the PDF is passed to Android's print system and the printer or print service you pick.</li>
 <li><strong>Searching by voice:</strong> your phone's speech app, such as Google's, listens and turns your words into text. It may send the sound to its own servers. DukaanBill receives only the text and uses it to search your items.</li>
 </ul>
@@ -75,7 +85,7 @@ a { color: var(--link); }
 <li><strong>Temporary bill PDFs:</strong> removed the next time the app starts.</li>
 <li><strong>Everything at once:</strong> the app has no button for this. Clear the app's storage in your phone's Settings, or uninstall the app.</li>
 </ul>
-<p>Bills you downloaded, shared or printed are not removed by the app. Delete those yourself.</p>
+<p>Backups, and bills you downloaded, shared or printed, are not removed by the app. Delete those yourself.</p>
 
 <h2>Children</h2>
 <p>DukaanBill is made for shops. It is not directed at children, and the developer does not knowingly collect children's data.</p>
