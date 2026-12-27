@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- One file, two uses: the app shows it under About > Privacy policy, and the same page goes online for Google Play. The app and tools/make-policy-page.ps1 put the app name in place of PardaPix. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PardaPix Privacy Policy</title>
+<style>
+:root { --bg: #fdf8fb; --text: #211a1f; --muted: #54434e; --link: #6b2c5f; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #181216; --text: #ecdfe6; --muted: #d5c1cd; --link: #f0aedd; }
+}
+:root[data-theme="dark"] { --bg: #181216; --text: #ecdfe6; --muted: #d5c1cd; --link: #f0aedd; }
+body { background: var(--bg); color: var(--text); font: 16px/1.6 sans-serif; max-width: 44rem; margin: 0 auto; padding: 20px; overflow-wrap: break-word; }
+h1 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 4px; }
+h2 { font-size: 1.1rem; margin: 28px 0 6px; }
+p, ul { margin: 8px 0; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--link); }
+.date { color: var(--muted); }
+</style>
+</head>
+<body>
+<h1>PardaPix Privacy Policy</h1>
+<p class="date">Effective 27 December 2026</p>
+
+<p>PardaPix is an Android app by Jignesh Adalja that keeps photos and videos you choose in an encrypted place on your phone. This policy explains what the app stores, what leaves your phone, and how to delete it.</p>
+
+<p><strong>In short:</strong> your photos and videos stay on your phone. The developer never receives them. The app has no ads and no user accounts, and it does not use the internet.</p>
+
+<h2>What the app stores on your phone</h2>
+<ul>
+<li><strong>Photos and videos you hide:</strong> an encrypted copy of each file as it was, including anything saved inside it, such as the place where a photo was taken. If you share a file to the app instead of choosing it with the Hide button, Android may take that place out first.</li>
+<li><strong>Details about them:</strong> file name, type, size, date, video length, a small preview picture, and the albums you make. These are encrypted too.</li>
+<li><strong>Your lock:</strong> the key to your files, locked with your PIN and with your recovery code. The PIN and the code themselves are not stored.</li>
+<li><strong>Settings:</strong> such as the time until the app locks, and how many wrong PINs were entered.</li>
+</ul>
+<p>All of this is in the app's private storage, which other apps cannot normally open. Android's automatic backup is turned off for this app. Screenshots are blocked.</p>
+
+<h2>If you forget your PIN</h2>
+<p>The recovery code you wrote down opens the app. Without the PIN and without the code, nobody can open your hidden files. The developer has no other key.</p>
+
+<h2>Permissions and why they are used</h2>
+<ul>
+<li><strong>Fingerprint:</strong> to unlock the app, if you turn it on. Android does the check. The app never sees your fingerprint.</li>
+<li><strong>Notifications, foreground service and keeping the phone awake:</strong> to show progress and finish when you hide, unhide, back up or restore.</li>
+</ul>
+<p>The app does not ask for access to your gallery, contacts, camera or location. Android gives the app only the photos and videos you choose or share to it.</p>
+
+<h2>Removing originals from the gallery</h2>
+<p>When a hidden copy has been checked, the app asks whether to remove the original from the gallery. It removes originals only if you say yes. Copies in other places, such as Google Photos, another phone or a computer, are not removed.</p>
+
+<h2>What leaves the app</h2>
+<p>Files leave the app only when you choose one of these:</p>
+<ul>
+<li><strong>Unhide:</strong> the photo or video goes back to your phone's gallery without encryption. Other apps with access to your gallery can see it there.</li>
+<li><strong>Backup:</strong> one file is saved where you choose, such as a memory card or a cloud drive. It holds your hidden photos and videos, their details and your albums, and it is encrypted with the password you set. If you forget that password, nobody can open the backup. A cloud drive or other service you choose handles the file under its own privacy policy.</li>
+<li><strong>Copying the recovery code:</strong> it goes to your phone's clipboard, where other apps may be able to read it.</li>
+</ul>
+
+<h2>Google Play</h2>
+<p>If you install the app from Google Play, Google may give the developer crash reports and usage statistics, depending on your phone's settings. These do not contain your photos or videos and are not linked to your name.</p>
+
+<h2>How long files are kept and how to delete them</h2>
+<ul>
+<li><strong>Hidden files</strong> are kept until you unhide or delete them.</li>
+<li><strong>Deleted files</strong> stay in the app's bin for 30 days and are then removed when you next open the app. You can delete them from the bin earlier.</li>
+<li><strong>Everything at once:</strong> clear the app's storage in your phone's Settings, or uninstall the app. This deletes all hidden files. Unhide them or make a backup first if you want to keep them.</li>
+</ul>
+<p>Backup files are not removed when you delete something in the app or uninstall it. Delete those yourself.</p>
+
+<h2>Children</h2>
+<p>PardaPix is not directed at children, and the developer does not knowingly collect children's data.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will appear in the app and on its web page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy? Write to Jignesh Adalja at <a href="mailto:jignesh.yu@gmail.com">jignesh.yu@gmail.com</a>.</p>
+</body>
+</html>
